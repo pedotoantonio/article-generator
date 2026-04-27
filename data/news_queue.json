@@ -1,0 +1,72 @@
+[
+  {
+    "title": "Google banks on AI edge to catch up to cloud rivals Amazon and Microsoft",
+    "url": "https://www.ft.com/content/2429f0f0-b685-4747-b425-bf8001a2e94c",
+    "source": "Hacker News",
+    "summary": "Article URL: https://www.ft.com/content/2429f0f0-b685-4747-b425-bf8001a2e94c\nComments URL: https://news.ycombinator.com/item?id=47916410\nPoints: 83\n# Comments: 56",
+    "priority_score": 70
+  },
+  {
+    "title": "Google Cloud Next proves what we suspected: Everything is AI now",
+    "url": "https://go.theregister.com/feed/www.theregister.com/2026/04/27/google_cloud_next_proves_what/",
+    "source": "The Register",
+    "summary": "Join us for this week's Kettle as we dive into GCN and the latest not-so-alarming revelations about Mythos KETTLE\u00a0 If you needed further evidence that AI comes first in pretty much everything nowadays, look no further than this year's Google Cloud Next show, which happened last week.\u2026",
+    "priority_score": 50
+  },
+  {
+    "title": "Nearly half of cybersecurity pros want to quit - here's why",
+    "url": "https://www.zdnet.com/article/nearly-half-of-cybersecurity-pros-want-to-quit-heres-why/",
+    "source": "ZDNet",
+    "summary": "Research suggests security specialists around the globe are unhappy, but there is hope.",
+    "priority_score": 40
+  },
+  {
+    "title": "DeepSeek-V4 arrives with near state-of-the-art intelligence at 1/6th the cost of Opus 4.7, GPT-5.5",
+    "url": "https://venturebeat.com/technology/deepseek-v4-arrives-with-near-state-of-the-art-intelligence-at-1-6th-the-cost-of-opus-4-7-gpt-5-5",
+    "source": "VentureBeat",
+    "summary": "The whale has resurfaced. DeepSeek, the Chinese AI startup offshoot of High-Flyer Capital Management quantitative analysis firm, became a near-overnight sensation globally in January 2025 with the release of its open source R1 model that matched proprietary U.S. giants.It's been an epoch in AI since then, and while DeepSeek has released several updates to that model and its other V3 series, the international AI and business community has been largely waiting with baited breath for the follow-up ",
+    "priority_score": 40
+  },
+  {
+    "title": "AI's not going to kill open source code security",
+    "url": "https://go.theregister.com/feed/www.theregister.com/2026/04/26/opinion_column/",
+    "source": "The Register",
+    "summary": "Cal.com considers AGPL a license to drill, but not everyone feels that way Opinion\u00a0 Cal.com has closed its commercial codebase, abandoning years of AGPL-3.0 licensing in a move that has alarmed the developer community that helped build it and sent ripples through the broader open source world.\u2026",
+    "priority_score": 40
+  },
+  {
+    "title": "Google\u2019s new gradient icon design is coming to more apps",
+    "url": "https://www.theverge.com/tech/918852/googles-new-gradient-icon-design-is-coming-to-more-apps",
+    "source": "The Verge",
+    "summary": "In late 2025, Google started rolling out new icons with a gradient design. Now it seems the new look is coming to the rest of Google's apps. 9to5Google got its hands on images of the new icons that ditch the uniform circle design that tries to cram in every color of the Google logo. In [\u2026]",
+    "priority_score": 35
+  },
+  {
+    "title": "Truecaller faces mounting pressures as its growth matures",
+    "url": "https://techcrunch.com/2026/04/26/truecaller-faces-mounting-pressures-as-its-growth-matures/",
+    "source": "TechCrunch",
+    "summary": "As growth slows, Truecaller is leaning on subscriptions, business services, and new features to sustain momentum beyond India.",
+    "priority_score": 30
+  },
+  {
+    "title": "Microsoft issues emergency update for macOS and Linux ASP.NET threat",
+    "url": "https://arstechnica.com/security/2026/04/microsoft-issues-emergency-update-for-macos-and-linux-asp-net-threat/",
+    "source": "Ars Technica",
+    "summary": "When authentication fails, things can go very, very wrong.",
+    "priority_score": 30
+  },
+  {
+    "title": "After three months on Linux, I don\u2019t miss Windows at all",
+    "url": "https://www.theverge.com/tech/918797/switched-to-linux-dont-miss-windows",
+    "source": "The Verge",
+    "summary": "In January I finally made good on my threat/promise to install Linux on my desktop. I wanted to see how far I could get using a Linux PC as my main computer without doing a bunch of research beforehand or troubleshooting afterwards. Since then I have booted into Windows exactly twice: once to scan a [\u2026]",
+    "priority_score": 30
+  },
+  {
+    "title": "The Prompt API",
+    "url": "https://developer.chrome.com/docs/ai/prompt-api",
+    "source": "Hacker News",
+    "summary": "Article URL: https://developer.chrome.com/docs/ai/prompt-api\nComments URL: https://news.ycombinator.com/item?id=47917026\nPoints: 40\n# Comments: 18",
+    "priority_score": 30
+  }
+]

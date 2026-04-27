@@ -1,0 +1,25 @@
+[Unit]
+Description=Article Generator Service for antoniopedoto.it
+After=network.target postgresql.service
+Wants=postgresql.service
+
+[Service]
+Type=simple
+User=sysadmin
+Group=sysadmin
+WorkingDirectory=/home/sysadmin/article-generator
+Environment=PATH=/home/sysadmin/article-generator/venv/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/home/sysadmin/article-generator/venv/bin/python main.py --mode service
+Restart=always
+RestartSec=30
+
+# Logging
+StandardOutput=append:/home/sysadmin/article-generator/logs/service.log
+StandardError=append:/home/sysadmin/article-generator/logs/service_error.log
+
+# Security
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

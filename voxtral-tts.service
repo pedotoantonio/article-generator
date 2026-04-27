@@ -1,0 +1,23 @@
+[Unit]
+Description=Voxtral TTS API Service for CyberLeo
+After=network.target
+
+[Service]
+Type=simple
+User=sysadmin
+Group=sysadmin
+WorkingDirectory=/home/sysadmin/article-generator
+Environment="PATH=/home/sysadmin/article-generator/venv/bin:/usr/local/bin:/usr/bin:/bin"
+EnvironmentFile=/home/sysadmin/article-generator/.env
+ExecStart=/home/sysadmin/article-generator/venv/bin/python -m uvicorn voxtral_api:app --host 127.0.0.1 --port 8005
+Restart=always
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+# Security
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,34 @@
+# Article Generator Dependencies
+
+# Async HTTP client
+aiohttp>=3.9.0
+
+# Database
+asyncpg>=0.29.0
+
+# OpenAI
+openai>=1.12.0
+
+# RSS Feed parsing
+feedparser>=6.0.10
+
+# HTML parsing
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+
+# Scheduler
+APScheduler>=3.10.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Logging and utilities
+colorlog>=6.8.0
+
+# HTTP client for downloads
+httpx>=0.25.0
+
+# Google YouTube API
+google-api-python-client>=2.100.0
+google-auth-oauthlib>=1.1.0
+google-auth-httplib2>=0.1.1
